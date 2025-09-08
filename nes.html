@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-Powered To-Do & Events</title>
+    <link rel="stylesheet" href="nes.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AI To-Do & Events</h1>
+
+    <div class="list-section">
+      <h2>Quick Add (Natural Language)</h2>
+      <div class="input-group">
+        <input type="text" id="nlInput" placeholder="e.g. Meet John tomorrow at 2pm">
+        <button onclick="processNaturalLanguage()">Add</button>
+      </div>
+    </div>
+
+    <div class="list-section">
+      <h2>Tasks</h2>
+      <div class="input-group">
+        <input type="text" id="taskInput" placeholder="Add a new task">
+        <button onclick="addTask()">Add Task</button>
+      </div>
+      <ul id="taskList"></ul>
+    </div>
+
+    <div class="list-section">
+      <h2>Events</h2>
+      <div class="input-group">
+        <input type="text" id="eventInput" placeholder="Event description">
+        <input type="datetime-local" id="eventDate">
+        <button onclick="addEvent()">Add Event</button>
+      </div>
+      <ul id="eventList"></ul>
+    </div>
+
+    <div class="ai-section">
+      <button onclick="getAISuggestions()">Get AI Suggestions</button>
+      <div class="ai-suggestions" id="aiSuggestions">AI suggestions will appear here.</div>
+    </div>
+  </div>
+<script src="nes.js"></script>
+</body>
+</html>
